@@ -12,10 +12,6 @@ dist
 dist-ssr
 *.local
 
-src/components/layout
-src/components/posts
-src/pages/Posts.jsx
-
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
